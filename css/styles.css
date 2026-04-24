@@ -1,0 +1,279 @@
+/* === GLOBAL STYLE === */
+* {
+    box-sizing: border-box;
+    transition: all 0.2s ease-in-out;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f7f9fc; /* Light gray-blue background */
+    color: #333333; /* Dark gray text for readability */
+    margin: 0;
+    padding: 0;
+}
+
+/* === NAVBAR === */
+.navbar {
+    background-color: #ffffff; /* White background for navbar */
+    border-bottom: 1px solid #e0e4e8;
+    padding: 12px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #1e40af; /* Blue for logo */
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    margin-left: auto; /* Align to the right */
+}
+
+.nav-button {
+    background-color: #e5e7eb; /* Light gray for inactive buttons */
+    color: #374151;
+    padding: 8px 16px;
+    margin-left: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700; /* Bold text */
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-button.active {
+    background-color: #1e40af; /* Blue for active state */
+    color: #ffffff;
+}
+
+.nav-button:hover {
+    background-color: #d1d5db; /* Slightly darker gray on hover */
+}
+
+.nav-button.active:hover {
+    background-color: #1e3a8a; /* Darker blue on hover for active */
+}
+
+/* === CONTAINER === */
+.container {
+    max-width: 960px;
+    margin: 32px auto;
+    background-color: #ffffff; /* White background for container */
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #e0e4e8; /* Subtle border */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Light shadow for depth */
+}
+
+/* === HEADINGS === */
+h1 {
+    text-align: center;
+    color: #1e40af; /* Blue for professionalism */
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+h2 {
+    color: #1e40af; /* Blue for headings */
+    font-size: 1.4em;
+    font-weight: 500;
+    margin-top: 24px;
+    border-top: 1px solid #e0e4e8;
+    padding-top: 16px;
+    text-align: left; /* Align left for a more formal look */
+}
+
+/* === FORM === */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    margin-bottom: 0;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #4a5568; /* Medium gray for labels */
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db; /* Light gray border */
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1e40af; /* Blue border on focus */
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1); /* Subtle blue focus ring */
+}
+
+/* === BUTTONS === */
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+button[type="submit"] {
+    background-color: #1e40af; /* Blue primary button */
+    color: #ffffff;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e3a8a; /* Darker blue on hover */
+}
+
+.cancel-button {
+    background-color: #e5e7eb; /* Light gray for cancel */
+    color: #374151;
+}
+
+.cancel-button:hover {
+    background-color: #d1d5db; /* Slightly darker gray on hover */
+}
+
+/* === TABLE === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0e4e8;
+}
+
+th {
+    background-color: #f59e0b; /* Yellow for table headers */
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #fefcbf; /* Light yellow hover effect for rows */
+}
+
+/* === ACTION BUTTONS === */
+.btn-edit {
+    background-color: #10b981; /* Green for edit */
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.btn-edit:hover {
+    background-color: #059669; /* Darker green on hover */
+}
+
+.btn-delete {
+    background-color: #ef4444; /* Red for delete */
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.btn-delete:hover {
+    background-color: #dc2626; /* Darker red on hover */
+}
+
+/* === HR === */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #e0e4e8;
+    margin: 24px 0;
+}
+
+/* === FADE-IN ANIMATION === */
+.tab-content {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 12px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar .nav-links {
+        margin-top: 12px;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-button {
+        margin-bottom: 8px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .container {
+        padding: 24px;
+        margin: 16px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1.2em;
+    }
+
+    button {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
